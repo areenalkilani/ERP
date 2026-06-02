@@ -1,0 +1,5 @@
+2026/06/02-18:27:30.408 5648 Creating DB C:\Users\GOLD TECH\Desktop\ERP\.edge-test-ar\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/06/02-18:27:30.445 5648 Reusing MANIFEST C:\Users\GOLD TECH\Desktop\ERP\.edge-test-ar\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/06/02-18:27:32.968 5214 Level-0 table #5: started
+2026/06/02-18:27:32.979 5214 Level-0 table #5: 682657 bytes OK
+2026/06/02-18:27:32.985 5214 Delete type=0 #3

@@ -1,0 +1,44 @@
+{
+   "action": {
+      "default_icon": "icon-tweak-start.png",
+      "default_popup": "popup.html"
+   },
+   "background": {
+      "service_worker": "service-worker.bundle.js"
+   },
+   "commands": {
+      "_execute_action": {
+         "description": "Opens the extension popup.",
+         "suggested_key": {
+            "default": "Ctrl+Shift+Period"
+         }
+      },
+      "toggle-tweak-enabled-state": {
+         "description": "Runs/Stops the tweak browser extension.",
+         "suggested_key": {
+            "default": "Ctrl+Shift+Comma"
+         }
+      }
+   },
+   "content_security_policy": {
+      "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+   },
+   "description": "Mock or modify your HTTP requests to test, develop and demo your web application",
+   "host_permissions": [ "http://*/*", "https://*/*" ],
+   "icons": {
+      "128": "icon128.png",
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyT82CGEBfOYOerOwTrDHR59UHqnRXeUlIFnH0vQ5RSfwfv3553b3YQtFj7HdXmk7OGpLO+NbUyVMH9e6kcyI2PHSg+RTZ7RhjNyvXWGf/osP8eVak0SVvLbESGLUV2xsBTXrxWK+RJJgZukbr1m1lVBxw9XbmvZZdSe1I9x3MxSzzMaudqiZo19732ja6H1xLYaisI7ZZPc6BA0lxtOLZjEZV4QFVVc+JVfYNLUZ0XFOu60Ayf7elP7uokVNNxLHa5qVRipSMRj0OvWCCIveJXWvixFW1L+tldWEfXHzYDGKyEJGu/38FJ32mg4/4tXQO8SfEpZlWkezpebRMZ3DtQIDAQAB",
+   "manifest_version": 3,
+   "name": "tweak: mock and modify HTTP requests",
+   "permissions": [ "storage", "unlimitedStorage", "scripting" ],
+   "update_url": "https://edge.microsoft.com/extensionwebstorebase/v1/crx",
+   "version": "8.4.2",
+   "web_accessible_resources": [ {
+      "matches": [ "http://*/*", "https://*/*" ],
+      "resources": [ "intercept.bundle.js" ]
+   } ]
+}
