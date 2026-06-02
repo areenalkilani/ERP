@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5173",
     "icons": "powershell -ExecutionPolicy Bypass -File scripts/generate-icons.ps1",
-    "prebuild": "npm run icons",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1 --port 4173"
   },
